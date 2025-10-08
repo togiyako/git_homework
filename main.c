@@ -2,7 +2,6 @@
 
 int main(){
 
-
 printf("Not hello world!\n");
 
 return 0;
